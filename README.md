@@ -2,28 +2,27 @@
 
 <p align="center">
 Computer science and security student based in Nairobi, Kenya.<br>
-This profile collects the code I write and the security material I study.
+Hands-on work in Linux, networking and systems security.
 </p>
 
 <p align="center">
-<a href="https://www.linkedin.com/in/biwottson">LinkedIn</a> |
-<a href="https://github.com/biwottson?tab=repositories">All repositories</a>
+<a href="https://www.linkedin.com/in/biwottson">LinkedIn</a>
 </p>
 
 ---
 
 ## Focus
 
-Network and systems security, Linux, and systems programming in C.
+Network and systems security, digital forensics and incident response, and the Linux fundamentals that underpin them.
 
 ## Projects
 
-| Project | Language | Description |
-|---------|----------|-------------|
-| [Simple Shell](https://github.com/biwottson/Trishandi-simple_shell) | C | A Unix command-line interpreter. Shows a prompt, reads a command, then runs it with fork, execve and wait. Includes experiments with environment variables and PATH lookup. |
-| [printf](https://github.com/biwottson/printf) | C | Work from the ALX low-level programming track. |
-| [Low-level programming](https://github.com/biwottson/alx-low_level_programming) | C | Exercises on pointers, memory, strings and system calls. |
-| [System engineering and DevOps](https://github.com/biwottson/alx-system_engineering-devops) | Shell | Shell scripting and Linux administration exercises. |
+| Project | Description |
+|---------|-------------|
+| [Simple Shell](https://github.com/biwottson/Trishandi-simple_shell) | A Unix command-line interpreter that reads a command, creates a child process and runs the program. Covers process creation, the environment and PATH lookup. |
+| [System engineering and DevOps](https://github.com/biwottson/alx-system_engineering-devops) | Linux administration and shell scripting exercises. |
+| [Low-level programming](https://github.com/biwottson/alx-low_level_programming) | Exercises on memory, pointers, strings and system calls. |
+| [printf](https://github.com/biwottson/printf) | Formatted-output project from the same track. |
 
 The ALX repositories are coursework from the ALX Software Engineering programme. Each repository describes what it contains.
 
@@ -38,9 +37,9 @@ Forked references that I read and take notes from.
 | [h4cker](https://github.com/biwottson/h4cker) | Ethical hacking and security training resources |
 | [awesome-security](https://github.com/biwottson/awesome-security) | Security tools and learning resources |
 
-## Tools
+## Skills
 
-C, Shell, Python, JavaScript, TypeScript, Linux, Git
+Linux, networking, Python, Bash, Git
 
 ## Contact
 
