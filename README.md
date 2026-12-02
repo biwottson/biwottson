@@ -15,6 +15,12 @@ Hands-on work in Linux, networking and systems security.
 
 Network and systems security, digital forensics and incident response, and the Linux fundamentals that underpin them.
 
+## Tools and technologies
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=linux,bash,python,git,github,js,ts,nodejs,php,html,css,windows" alt="Linux, Bash, Python, Git, GitHub, JavaScript, TypeScript, Node.js, PHP, HTML, CSS, Windows" />
+</p>
+
 ## Projects
 
 | Project | Description |
@@ -36,10 +42,6 @@ Forked references that I read and take notes from.
 | [awesome-incident-response](https://github.com/biwottson/awesome-incident-response) | Incident response and digital forensics tools |
 | [h4cker](https://github.com/biwottson/h4cker) | Ethical hacking and security training resources |
 | [awesome-security](https://github.com/biwottson/awesome-security) | Security tools and learning resources |
-
-## Skills
-
-Linux, networking, Python, Bash, Git
 
 ## Contact
 
